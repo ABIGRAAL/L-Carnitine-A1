@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>L-Carnitine Lepidium HHS A1 | Պրեմիում էներգետիկ</title>
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #0b0b0b;
+      color: #f0f0f0;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* NEON ACCENT — electric blue + neon green mix */
+    :root {
+      --neon: #00e5ff;        /* electric blue */
+      --neon-green: #39ff14;
+      --dark-bg: #0b0b0b;
+      --card-bg: #151515;
+      --text-light: #f5f5f5;
+      --text-dim: #b0b0b0;
+      --whatsapp: #25D366;
+    }
+
+    h1, h2, h3 {
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: 2.5rem;
+      margin-bottom: 2rem;
+      text-transform: uppercase;
+      position: relative;
+      display: inline-block;
+    }
+    h2 i {
+      color: var(--neon);
+      margin-right: 12px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ---------- STICKY HEADER ---------- */
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(11, 11, 11, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(0, 229, 255, 0.2);
+      padding: 12px 0;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .logo {
+      font-weight: 900;
+      font-size: 1.5rem;
+      letter-spacing: -0.5px;
+      color: white;
+    }
+    .logo span {
+      color: var(--neon);
+    }
+    .header-actions {
+      display: flex;
+      gap: 12px;
+    }
+    .header-cta {
+      background: transparent;
+      border: 2px solid var(--neon);
+      color: var(--neon);
+      font-weight: 700;
+      padding: 10px 20px;
+      border-radius: 60px;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: 0.25s;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .header-cta i {
+      font-size: 1.1rem;
+    }
+    .header-cta:hover {
+      background: var(--neon);
+      color: #0b0b0b;
+      box-shadow: 0 0 20px var(--neon);
+      border-color: var(--neon);
+    }
+    .whatsapp-cta {
+      border-color: var(--whatsapp);
+      color: var(--whatsapp);
+    }
+    .whatsapp-cta:hover {
+      background: var(--whatsapp);
+      color: #0b0b0b;
+      box-shadow: 0 0 20px var(--whatsapp);
+      border-color: var(--whatsapp);
+    }
+
+    /* ---------- BUTTONS ---------- */
+    .btn {
+      display: inline-block;
+      background: transparent;
+      border: 2px solid var(--neon);
+      color: var(--neon);
+      font-weight: 700;
+      padding: 14px 32px;
+      border-radius: 60px;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: 0.25s;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      cursor: pointer;
+      margin: 6px 8px 6px 0;
+    }
+    .btn i {
+      margin-right: 8px;
+    }
+    .btn-primary {
+      background: var(--neon);
+      color: #0b0b0b;
+      border-color: var(--neon);
+      box-shadow: 0 4px 15px rgba(0, 229, 255, 0.3);
+    }
+    .btn-primary:hover {
+      background: transparent;
+      color: var(--neon);
+      box-shadow: 0 0 25px var(--neon);
+    }
+    .btn-outline-light {
+      border-color: var(--neon-green);
+      color: var(--neon-green);
+    }
+    .btn-outline-light:hover {
+      background: var(--neon-green);
+      color: #0b0b0b;
+      box-shadow: 0 0 20px var(--neon-green);
+      border-color: var(--neon-green);
+    }
+    .btn-whatsapp {
+      border-color: var(--whatsapp);
+      color: var(--whatsapp);
+    }
+    .btn-whatsapp:hover {
+      background: var(--whatsapp);
+      color: #0b0b0b;
+      box-shadow: 0 0 20px var(--whatsapp);
+      border-color: var(--whatsapp);
+    }
+    .btn-large {
+      padding: 18px 42px;
+      font-size: 1.2rem;
+    }
+
+    /* ---------- SECTIONS (fade animation) ---------- */
+    section {
+      padding: 80px 0;
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 0.7s ease;
+    }
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ---------- HERO ---------- */
+    .hero-grid {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .hero-content {
+      flex: 1 1 350px;
+    }
+    .hero-content h1 {
+      font-size: 3.5rem;
+      font-weight: 900;
+      line-height: 1.1;
+      text-transform: uppercase;
+    }
+    .hero-highlight {
+      color: var(--neon-green);
+      border-left: 6px solid var(--neon);
+      padding-left: 20px;
+      margin: 20px 0;
+    }
+    .price-tag {
+      font-size: 3rem;
+      font-weight: 900;
+      color: white;
+      margin: 25px 0 10px;
+    }
+    .price-tag small {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--neon);
+    }
+    .hero-image {
+      flex: 1 1 300px;
+      display: flex;
+      justify-content: center;
+    }
+    .product-placeholder {
+      width: 100%;
+      max-width: 380px;
+      aspect-ratio: 1/1.2;
+      background: radial-gradient(circle at 30% 20%, #1e3a3f, #0a1215);
+      border-radius: 40% 60% 30% 70% / 50% 40% 60% 50%;
+      border: 2px solid var(--neon);
+      box-shadow: 0 0 60px rgba(0, 229, 255, 0.25);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .product-placeholder i {
+      font-size: 8rem;
+      color: var(--neon-green);
+      filter: drop-shadow(0 0 15px #39ff14);
+    }
+    .product-placeholder span {
+      margin-top: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: white;
+      letter-spacing: 3px;
+    }
+
+    /* ---------- BENEFITS (grid) ---------- */
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .benefit-card {
+      background: var(--card-bg);
+      border-radius: 32px;
+      padding: 36px 20px;
+      text-align: center;
+      border: 1px solid #2a2a2a;
+      transition: all 0.25s;
+      backdrop-filter: blur(4px);
+    }
+    .benefit-card:hover {
+      border-color: var(--neon);
+      transform: translateY(-6px);
+      box-shadow: 0 20px 30px -10px rgba(0,0,0,0.7);
+    }
+    .benefit-card i {
+      font-size: 3.2rem;
+      color: var(--neon);
+      margin-bottom: 20px;
+    }
+    .benefit-card h3 {
+      font-size: 1.8rem;
+      margin-bottom: 8px;
+      color: white;
+    }
+    .benefit-card p {
+      color: var(--text-dim);
+    }
+
+    /* ---------- HOW IT WORKS ---------- */
+    .how-grid {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .how-item {
+      flex: 1 1 200px;
+      background: #11171a;
+      padding: 30px 24px;
+      border-radius: 24px;
+      border-bottom: 5px solid var(--neon);
+    }
+    .how-item h3 {
+      font-size: 2rem;
+      color: var(--neon-green);
+      margin-bottom: 16px;
+    }
+
+    /* ---------- PRODUCT SECTION ---------- */
+    .product-spotlight {
+      background: linear-gradient(145deg, #0f1a1f, #030708);
+      border-radius: 60px 20px 60px 20px;
+      padding: 50px 40px;
+      border: 1px solid var(--neon);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 30px;
+    }
+    .product-spotlight .details {
+      flex: 2 1 300px;
+    }
+    .product-spotlight h3 {
+      font-size: 2.8rem;
+      color: white;
+    }
+
+    /* ---------- TESTIMONIALS ---------- */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 30px;
+    }
+    .testimonial {
+      background: #121a1e;
+      padding: 30px 24px;
+      border-radius: 40px 10px 40px 10px;
+      border-left: 6px solid var(--neon-green);
+    }
+    .testimonial i {
+      color: var(--neon);
+      margin-bottom: 15px;
+      font-size: 1.8rem;
+    }
+    .testimonial p {
+      font-style: italic;
+      margin-bottom: 20px;
+    }
+    .author {
+      font-weight: 700;
+      color: var(--neon-green);
+    }
+
+    /* ---------- OFFER / URGENCY ---------- */
+    .offer-box {
+      background: #0a1419;
+      border: 2px dashed var(--neon);
+      border-radius: 50px 10px 50px 10px;
+      padding: 50px 40px;
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .offer-box h2 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+    .limited {
+      color: var(--neon-green);
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    /* ---------- FAQ ---------- */
+    .faq-item {
+      background: #11181c;
+      border-radius: 30px;
+      padding: 24px 30px;
+      margin-bottom: 18px;
+      border: 1px solid #2c3a42;
+      transition: 0.2s;
+    }
+    .faq-item:hover {
+      border-color: var(--neon);
+    }
+    .faq-question {
+      font-weight: 800;
+      font-size: 1.4rem;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: white;
+    }
+    .faq-question i {
+      color: var(--neon-green);
+    }
+    .faq-answer {
+      margin-top: 16px;
+      color: #ccc;
+      padding-left: 36px;
+    }
+
+    /* ---------- FINAL CTA ---------- */
+    .final-cta {
+      text-align: center;
+      background: #030b0e;
+      border-radius: 80px 20px 80px 20px;
+      padding: 70px 30px;
+      border: 1px solid var(--neon-green);
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      padding: 40px 0;
+      text-align: center;
+      border-top: 1px solid #1f2e35;
+    }
+    .footer-links a {
+      color: var(--neon);
+      font-size: 1.6rem;
+      margin: 0 15px;
+      transition: 0.2s;
+    }
+    .footer-links a:hover {
+      color: var(--neon-green);
+      text-shadow: 0 0 15px;
+    }
+    .footer-links .wa-link {
+      color: var(--whatsapp);
+    }
+    .footer-links .wa-link:hover {
+      color: var(--whatsapp);
+      text-shadow: 0 0 15px var(--whatsapp);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      h2 { font-size: 2rem; }
+      .hero-content h1 { font-size: 2.8rem; }
+      .benefits-grid { grid-template-columns: repeat(2, 1fr); }
+      .header-cta { padding: 8px 14px; font-size: 0.8rem; }
+      .product-placeholder i { font-size: 6rem; }
+    }
+    @media (max-width: 480px) {
+      .benefits-grid { grid-template-columns: 1fr; }
+      .hero-content h1 { font-size: 2.2rem; }
+      .btn { display: block; width: 100%; margin: 10px 0; text-align: center; }
+      .btn-group { display: flex; flex-direction: column; }
+    }
+
+    /* utility */
+    .text-neon { color: var(--neon); }
+    .mb-2 { margin-bottom: 20px; }
+    .btn-group { display: flex; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+
+<!-- STICKY HEADER with WhatsApp -->
+<header class="sticky-header">
+  <div class="container header-inner">
+    <div class="logo">L-CARNITINE <span>LEPIDIUM</span> HHS A1</div>
+    <div class="header-actions">
+      <a href="https://wa.me/37477550018?text=%D4%B2%D5%A1%D6%80%D6%87%20%D5%B1%D5%A5%D5%A6%2C%20%D5%A5%D5%BD%20%D5%B0%D5%A5%D5%BF%D5%A1%D6%84%D6%80%D6%84%D6%80%D5%BE%D5%A1%D5%AE%20%D5%A5%D5%B4%20L-Carnitine%20Lepidium%20HHS%20A1-%D5%B8%D5%BE%3A%20%D4%BD%D5%B6%D5%A4%D6%80%D5%B8%D6%82%D5%B4%20%D5%A5%D5%B4%20%D5%BA%D5%A1%D5%BF%D5%BE%D5%AB%D6%80%D5%A5%D5%AC" target="_blank" class="header-cta whatsapp-cta"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      <a href="https://instagram.com/lcarnitine_a1_" target="_blank" class="header-cta"><i class="fab fa-instagram"></i> Instagram</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO SECTION with WhatsApp button added -->
+  <section id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>ԱՅՐԵՔ ՃԱՐՊԸ<br>ԲԱՐՁՐԱՑՐԵՔ <span class="text-neon">ՈՒԺԸ</span></h1>
+        <div class="hero-highlight">
+          <p style="font-size:1.4rem; font-weight:600;">L-Carnitine + Lepidium (Maca) · Պրեմիում ֆունկցիոնալ ըմպելիք</p>
+        </div>
+        <div class="price-tag">15,000 <small>դրամ</small></div>
+        <p style="margin-bottom: 28px; color:#ccc; max-width:500px;">Ակնթարթ էներգիա, ֆոկուս և ճարպերի արդյունավետ այրում։ Նախատեսված է հաղթողների համար։</p>
+        <div class="btn-group">
+          <a href="https://instagram.com/lcarnitine_a1_" target="_blank" class="btn btn-primary"><i class="fas fa-bolt"></i> Գնել հիմա</a>
+          <a href="https://wa.me/37477550018?text=%D4%B2%D5%A1%D6%80%D6%87%20%D5%B1%D5%A5%D5%A6%2C%20%D5%A5%D5%BD%20%D5%B0%D5%A5%D5%BF%D5%A1%D6%84%D6%80%D6%84%D6%80%D5%BE%D5%A1%D5%AE%20%D5%A5%D5%B4%20L-Carnitine%20Lepidium%20HHS%20A1-%D5%B8%D5%BE%3A%20%D4%BD%D5%B6%D5%A4%D6%80%D5%B8%D6%82%D5%B4%20%D5%A5%D5%B4%20%D5%BA%D5%A1%D5%BF%D5%BE%D5%AB%D6%80%D5%A5%D5%AC" target="_blank" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Գրել WhatsApp</a>
+          <a href="https://instagram.com/lcarnitine_a1_" target="_blank" class="btn btn-outline-light"><i class="fab fa-instagram"></i> Գրել Instagram</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="product-placeholder">
+          <i class="fas fa-flask"></i>
+          <i class="fas fa-bolt" style="font-size:3rem; margin-top:-15px;"></i>
+          <span>HHS A1</span>
+          <div style="margin-top:10px; color:var(--neon-green);">⚡ PREMIUM ⚡</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS (4 blocks) -->
+  <section id="benefits">
+    <div class="container">
+      <h2><i class="fas fa-fire"></i> ԱՌԱՎԵԼՈՒԹՅՈՒՆՆԵՐ</h2>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <i class="fas fa-weight-scale"></i>
+          <h3>Ճարպերի այրում</h3>
+          <p>L-Carnitine-ը արագացնում է ճարպաթթուների փոխադրումը միտոքոնդրիաներ՝ ուժեղացնելով լիպոլիզը։</p>
+        </div>
+        <div class="benefit-card">
+          <i class="fas fa-bolt"></i>
+          <h3>Էներգիայի պայթյուն</h3>
+          <p>Անմիջական էներգիա առանց կոֆեինի տատանումների։ Իդեալական է մարզումներից առաջ։</p>
+        </div>
+        <div class="benefit-card">
+          <i class="fas fa-brain"></i>
+          <h3>Ֆոկուս</h3>
+          <p>Lepidium (Maca) արմատը բարելավում է մտավոր կենտրոնացումը և տրամադրությունը։</p>
+        </div>
+        <div class="benefit-card">
+          <i class="fas fa-dumbbell"></i>
+          <h3>Արդյունավետություն</h3>
+          <p>Բարձրացնում է տոկունությունը, նվազեցնում հոգնածությունը և արագացնում վերականգնումը։</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how-it-works">
+    <div class="container">
+      <h2><i class="fas fa-microscope"></i> ԻՆՉՊԵՍ Է ԱՇԽԱՏՈՒՄ</h2>
+      <div class="how-grid">
+        <div class="how-item">
+          <h3>L-Carnitine</h3>
+          <p>Տեղափոխում է ճարպաթթուները միտոքոնդրիաներ, որտեղ դրանք այրվում են որպես էներգիա։ Արագացնում է նյութափոխանակությունը։</p>
+        </div>
+        <div class="how-item">
+          <h3>Lepidium (Maca)</h3>
+          <p>Ադապտոգեն, որը բարձրացնում է օրգանիզմի դիմացկունությունը, հորմոնալ հավասարակշռությունը և մտավոր սրությունը։</p>
+        </div>
+        <div class="how-item">
+          <h3>Համատեղ էֆեկտ</h3>
+          <p>Սիներգիան ապահովում է կայուն էներգիա, ճարպերի արագ այրում և մաքուր միտք՝ առանց կողմնակի ազդեցությունների։</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT SECTION with WhatsApp -->
+  <section id="product">
+    <div class="container">
+      <div class="product-spotlight">
+        <div class="details">
+          <h3>L-Carnitine Lepidium HHS A1</h3>
+          <div style="font-size:2.5rem; font-weight:900; margin:15px 0;">15,000 դրամ</div>
+          <p style="font-size:1.2rem; margin-bottom:24px;">Պրեմիում որակի ֆունկցիոնալ ըմպելիք՝ ստեղծված նրանց համար, ովքեր պահանջում են առավելագույն արդյունք։ Ամենակարճ ժամկետում էներգիա, ֆոկուս և ճարպերի այրում։</p>
+          <div class="btn-group">
+            <a href="https://wa.me/37477550018?text=%D4%B2%D5%A1%D6%80%D6%87%20%D5%B1%D5%A5%D5%A6%2C%20%D5%A5%D5%BD%20%D5%B0%D5%A5%D5%BF%D5%A1%D6%84%D6%80%D6%84%D6%80%D5%BE%D5%A1%D5%AE%20%D5%A5%D5%B4%20L-Carnitine%20Lepidium%20HHS%20A1-%D5%B8%D5%BE%3A%20%D4%BD%D5%B6%D5%A4%D6%80%D5%B8%D6%82%D5%B4%20%D5%A5%D5%B4%20%D5%BA%D5%A1%D5%BF%D5%BE%D5%AB%D6%80%D5%A5%D5%AC" target="_blank" class="btn btn-primary btn-large"><i class="fab fa-whatsapp"></i> Պատվիրել WhatsApp-ով</a>
+            <a href="https://instagram.com/lcarnitine_a1_" target="_blank" class="btn btn-outline-light btn-large"><i class="fab fa-instagram"></i> Instagram</a>
+          </div>
+        </div>
+        <div style="flex:1; min-width:180px; text-align:center;">
+          <i class="fas fa-crown" style="font-size:7rem; color:var(--neon-green); opacity:0.9;"></i>
+          <p style="margin-top:10px;">⚡ LIMITED EDITION ⚡</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF / TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="container">
+      <h2><i class="fas fa-star"></i> ԻՐԱԿԱՆ ԿԱՐԾԻՔՆԵՐ</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial">
+          <i class="fas fa-quote-right"></i>
+          <p>«Մարզումների ժամանակ էներգիան ուղղակի անհավատալի է։ Ճարպերն այրվում են աչքիս առաջ։ Լավագույն ներդրումն է։»</p>
+          <div class="author">— Արամ Կ․</div>
+        </div>
+        <div class="testimonial">
+          <i class="fas fa-quote-right"></i>
+          <p>«Առավոտյան ընդունում եմ և ամբողջ օրը կենտրոնացած եմ։ Ոչ մի կոֆեինային անկում։»</p>
+          <div class="author">— Աննա Մ․</div>
+        </div>
+        <div class="testimonial">
+          <i class="fas fa-quote-right"></i>
+          <p>«2 շաբաթում նիհարեցի 3 կգ՝ առանց սովի զգացողության։ Համն էլ հաճելի է։»</p>
+          <div class="author">— Գևորգ Ս․</div>
+        </div>
+        <div class="testimonial">
+          <i class="fas fa-quote-right"></i>
+          <p>«Պրոֆեսիոնալ մարզիկ եմ, HHS A1-ը դարձավ իմ գաղտնի զենքը։»</p>
+          <div class="author">— Լիլիթ Հ․</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFER / URGENCY -->
+  <section id="offer">
+    <div class="container">
+      <div class="offer-box">
+        <i class="fas fa-hourglass-half" style="font-size:3rem; color:var(--neon);"></i>
+        <h2>ՍԱՀՄԱՆԱՓԱԿ ՔԱՆԱԿՈՒԹՅՈՒՆ</h2>
+        <p style="font-size:1.5rem; font-weight:700; margin:10px 0;">Միայն այս շաբաթ՝ <span class="limited">ԱՆՎՃԱՐ ԱՌԱՔՈՒՄ</span> Երևանում</p>
+        <p style="margin-bottom:25px;">Պահեստում մնացել է սահմանափակ խմբաքանակ։ Մի՛ հետաձգեք ձեր արդյունքը։</p>
+        <a href="https://wa.me/37477550018?text=%D4%B2%D5%A1%D6%80%D6%87%20%D5%B1%D5%A5%D5%A6%2C%20%D5%A5%D5%BD%20%D5%B0%D5%A5%D5%BF%D5%A1%D6%84%D6%80%D6%84%D6%80%D5%BE%D5%A1%D5%AE%20%D5%A5%D5%B4%20L-Carnitine%20Lepidium%20HHS%20A1-%D5%B8%D5%BE%3A%20%D4%BD%D5%B6%D5%A4%D6%80%D5%B8%D6%82%D5%B4%20%D5%A5%D5%B4%20%D5%BA%D5%A1%D5%BF%D5%BE%D5%AB%D6%80%D5%A5%D5%AC" target="_blank" class="btn btn-whatsapp btn-large"><i class="fab fa-whatsapp"></i> Ստանալ հիմա</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <h2><i class="fas fa-circle-question"></i> ՀԱՃԱԽ ՏՐՎՈՂ ՀԱՐՑԵՐ</h2>
+      <div class="faq-item">
+        <div class="faq-question"><i class="fas fa-plus-circle"></i> Ինչպե՞ս ընդունել L-Carnitine Lepidium HHS A1-ը։</div>
+        <div class="faq-answer">Խորհուրդ է տրվում օրական 1 շիշ (330 մլ) մարզումից 20-30 րոպե առաջ կամ առավոտյան՝ դատարկ ստամոքսին։</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question"><i class="fas fa-plus-circle"></i> Կա՞ն կողմնակի ազդեցություններ։</div>
+        <div class="faq-answer">Բաղադրությունը 100% բնական է, առանց արհեստական խթանիչների։ Անհատական անհանդուրժողականության դեպքում խորհրդակցեք բժշկի հետ։</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question"><i class="fas fa-plus-circle"></i> Որքա՞ն արագ կտեսնեմ արդյունքը։</div>
+        <div class="faq-answer">Էներգիայի աճը զգացվում է առաջին իսկ ընդունումից։ Ճարպերի այրման տեսանելի արդյունքները նկատելի են 2-3 շաբաթվա ընթացքում՝ կանոնավոր օգտագործման դեպքում։</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question"><i class="fas fa-plus-circle"></i> Կարո՞ղ եմ համատեղել այլ հավելումների հետ։</div>
+        <div class="faq-answer">Այո, HHS A1-ը համատեղելի է սպիտակուցի, BCAA-ի և վիտամինների հետ։ Խուսափեք կոֆեինի մեծ չափաբաժիններից։</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question"><i class="fas fa-plus-circle"></i> Ինչպե՞ս պատվիրել։</div>
+        <div class="faq-answer">Սեղմեք «Գնել հիմա» կամ գրեք մեզ WhatsApp-ում (+37477550018) կամ Instagram-ում @lcarnitine_a1_ ։ Առաքումն իրականացվում է 1-2 օրվա ընթացքում։</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA with WhatsApp and Instagram -->
+  <section id="final-cta">
+    <div class="container">
+      <div class="final-cta">
+        <h2 style="font-size:3rem; color:white;">ՊԱՏՐԱՍՏ Ե՞Ք ՓՈԽԵԼ ԽԱՂԸ</h2>
+        <p style="font-size:1.5rem; margin:20px 0;">L-Carnitine Lepidium HHS A1 — Ձեր էներգիան, ֆոկուսը և մարմինը նոր մակարդակի վրա։</p>
+        <div class="btn-group" style="justify-content:center;">
+          <a href="https://wa.me/37477550018?text=%D4%B2%D5%A1%D6%80%D6%87%20%D5%B1%D5%A5%D5%A6%2C%20%D5%A5%D5%BD%20%D5%B0%D5%A5%D5%BF%D5%A1%D6%84%D6%80%D6%84%D6%80%D5%BE%D5%A1%D5%AE%20%D5%A5%D5%B4%20L-Carnitine%20Lepidium%20HHS%20A1-%D5%B8%D5%BE%3A%20%D4%BD%D5%B6%D5%A4%D6%80%D5%B8%D6%82%D5%B4%20%D5%A5%D5%B4%20%D5%BA%D5%A1%D5%BF%D5%BE%D5%AB%D6%80%D5%A5%D5%AC" target="_blank" class="btn btn-whatsapp btn-large"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="https://instagram.com/lcarnitine_a1_" target="_blank" class="btn btn-primary btn-large"><i class="fab fa-instagram"></i> Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER with WhatsApp icon added -->
+<footer>
+  <div class="container">
+    <div class="footer-links">
+      <a href="https://wa.me/37477550018?text=%D4%B2%D5%A1%D6%80%D6%87%20%D5%B1%D5%A5%D5%A6%2C%20%D5%A5%D5%BD%20%D5%B0%D5%A5%D5%BF%D5%A1%D6%84%D6%80%D6%84%D6%80%D5%BE%D5%A1%D5%AE%20%D5%A5%D5%B4%20L-Carnitine%20Lepidium%20HHS%20A1-%D5%B8%D5%BE%3A%20%D4%BD%D5%B6%D5%A4%D6%80%D5%B8%D6%82%D5%B4%20%D5%A5%D5%B4%20%D5%BA%D5%A1%D5%BF%D5%BE%D5%AB%D6%80%D5%A5%D5%AC" target="_blank" class="wa-link"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://instagram.com/lcarnitine_a1_" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+    <div style="margin: 25px 0 10px; font-weight:700; letter-spacing:2px;">L-Carnitine Lepidium HHS A1</div>
+    <p style="color:#777; font-size:0.9rem;">© 2026 · Պրեմիում ֆունկցիոնալ ըմպելիք · Բոլոր իրավունքները պաշտպանված են</p>
+  </div>
+</footer>
+
+<!-- MINIMAL JS: fade-in on scroll -->
+<script>
+  (function() {
+    "use strict";
+    const sections = document.querySelectorAll('section');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -20px 0px' });
+    
+    sections.forEach(section => observer.observe(section));
+    
+    window.addEventListener('load', () => {
+      document.querySelectorAll('section').forEach(s => {
+        const rect = s.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.8) {
+          s.classList.add('visible');
+        }
+      });
+    });
+    
+    setTimeout(() => {
+      const hero = document.getElementById('hero');
+      if (hero && !hero.classList.contains('visible')) hero.classList.add('visible');
+    }, 50);
+  })();
+</script>
+
+</body>
+</html>
